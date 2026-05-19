@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Mudassir Khan | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brandBg: '#0B0F19',
+                        brandCard: '#131C2E',
+                        brandAccent: '#38BDF8', /* Futuristic Tech Blue */
+                        brandGold: '#F59E0B',
+                    },
+                    animation: {
+                        'float': 'float 4s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0B0F19;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(56, 189, 248, 0.05) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(245, 158, 11, 0.03) 0px, transparent 50%);
+        }
+        /* Glassmorphism utility */
+        .glass-panel {
+            background: rgba(19, 28, 46, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        /* Custom Scrollbar for horizontal slider */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="text-slate-200 antialiased selection:bg-brandAccent selection:text-brandBg">
+
+    <nav class="sticky top-0 z-50 glass-panel border-b border-slate-800/50">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-brandAccent to-blue-600 flex items-center justify-center font-bold text-white text-sm shadow-lg shadow-brandAccent/20">M</div>
+                <span class="font-extrabold tracking-tight text-white text-sm sm:text-base md:text-lg">MUHAMMAD MUDASSIR <span class="text-brandAccent">KHAN</span></span>
+            </div>
+            <div class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-400">
+                <a href="#hero" class="hover:text-brandAccent transition-colors">Home</a>
+                <a href="#about" class="hover:text-brandAccent transition-colors">Profile Pod</a>
+                <a href="#work" class="hover:text-brandAccent transition-colors">My Work</a>
+                <a href="#contact" class="bg-brandAccent/10 text-brandAccent border border-brandAccent/20 hover:bg-brandAccent hover:text-brandBg px-4 py-2 rounded-xl transition-all">Let's Talk</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="min-h-[calc(100vh-80px)] flex items-center px-6 py-12 max-w-6xl mx-auto grid md:grid-cols-12 gap-12 relative overflow-hidden">
+        
+        <div class="md:col-span-7 flex flex-col justify-center text-center md:text-left z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl glass-panel text-xs font-bold text-brandAccent w-fit mx-auto md:mx-0 mb-6 uppercase tracking-wider">
+                <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span> SDR Manager & Law Student
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-none mb-6">
+                Hi, my name is <br class="hidden sm:inline">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-200 to-brandAccent">Mudassir Khan.</span>
+            </h1>
+            <p class="text-slate-400 text-base sm:text-lg max-w-xl mb-8 leading-relaxed">
+                I engineer outbound B2B pipeline frameworks generating over <span class="text-brandAccent font-semibold">$360K+ in revenue</span> across international markets, integrating high-performance closing architectures with the negotiation mechanics of a legal scholar[cite: 9, 12].
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                <a href="#work" class="bg-brandAccent hover:bg-sky-400 text-brandBg font-bold px-8 py-4 rounded-xl transition-all shadow-lg shadow-brandAccent/20 text-center">
+                    See My Work
+                </a>
+                <a href="#contact" class="glass-panel hover:bg-slate-800/40 text-white font-bold px-8 py-4 rounded-xl transition-all text-center">
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+
+        <div class="md:col-span-5 flex items-center justify-center relative min-h-[300px]">
+            <div class="absolute w-72 h-72 bg-brandAccent/10 rounded-full blur-[80px] animate-pulse-slow"></div>
+            
+            <div class="w-64 h-64 sm:w-80 sm:h-80 rounded-3xl glass-panel relative flex flex-col items-center justify-center border border-slate-700/50 shadow-2xl animate-float">
+                <div class="absolute bottom-4 w-[85%] h-1/2 bg-slate-800/80 rounded-2xl border border-slate-700 flex flex-col justify-between p-4 shadow-inner">
+                    <div class="w-full h-8 rounded-lg bg-brandBg border border-slate-700 flex items-center px-2 justify-between">
+                        <div class="flex gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-red-500"></span>
+                            <span class="w-1.5 h-1.5 rounded-full bg-yellow-500"></span>
+                            <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>
+                        </div>
+                        <span class="text-[9px] text-brandAccent font-mono">GHL_CRM_Active</span>
+                    </div>
+                    <div class="flex items-center justify-between text-white mt-2">
+                        <div>
+                            <div class="text-xs font-black text-brandGold">$360K+</div>
+                            <div class="text-[8px] text-slate-400 uppercase tracking-wider">Revenue Managed</div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-xs font-black text-brandAccent">60+ Daily</div>
+                            <div class="text-[8px] text-slate-400 uppercase tracking-wider">B2B Calls</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute top-10 w-20 h-20 rounded-2xl bg-gradient-to-tr from-brandAccent/20 to-blue-500/20 border border-brandAccent/40 flex items-center justify-center text-3xl shadow-lg">
+                    👔
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-slate-950/40 border-y border-slate-900 px-6">
+        <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="lg:col-span-5 flex justify-center relative">
+                <div class="w-56 h-80 rounded-full glass-panel relative border-2 border-brandAccent/30 flex items-center justify-center shadow-[0_0_50px_rgba(56,189,248,0.15)] overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-transparent via-white/5 to-transparent pointer-events-none"></div>
+                    <div class="absolute bottom-0 w-full h-1/3 bg-gradient-to-t from-brandAccent/20 to-transparent"></div>
+                    
+                    <div class="z-10 flex flex-col items-center animate-float">
+                        <span class="text-5xl mb-4 filter drop-shadow-[0_0_15px_rgba(56,189,248,0.6)]">⚖️</span>
+                        <div class="text-xs font-mono font-bold tracking-widest text-brandAccent uppercase bg-brandBg/80 px-3 py-1 rounded-full border border-brandAccent/30">
+                            ADVOCACY INJECTED
+                        </div>
+                    </div>
+
+                    <div class="absolute inset-0 bg-[linear-gradient(rgba(18,16,16,0)_50%,rgba(0,0,0,0.25)_50%),linear-gradient(90deg,rgba(255,0,0,0.06),rgba(0,255,0,0.02),rgba(0,0,255,0.06))] bg-[length:100%_4px,3px_100%] pointer-events-none opacity-40"></div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 flex flex-col justify-center">
+                <span class="text-xs font-mono text-brandAccent tracking-widest uppercase mb-2">// CORE SYSTEM METRICS</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-6">Execution Capabilities & Core Skills</h2>
+                
+                <p class="text-slate-400 mb-8 text-sm sm:text-base leading-relaxed">
+                    Parallel training in legal infrastructure and commercial execution has built a powerful cross-functional dynamic[cite: 11]. Competency matrix calibrated across modern CRM tech and courtroom argumentation models[cite: 12, 44].
+                </p>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="p-4 rounded-xl bg-brandCard/40 border border-slate-800/80">
+                        <div class="text-xs text-brandAccent font-mono mb-1">SKILL_01 // ARCHITECTURE</div>
+                        <div class="text-sm font-bold text-white">Outbound Sales Strategy [cite: 82]</div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-brandCard/40 border border-slate-800/80">
+                        <div class="text-xs text-brandAccent font-mono mb-1">SKILL_02 // SYSTEM</div>
+                        <div class="text-sm font-bold text-white">GoHighLevel CRM & Automations [cite: 44, 83]</div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-brandCard/40 border border-slate-800/80">
+                        <div class="text-xs text-brandAccent font-mono mb-1">SKILL_03 // TACTIC</div>
+                        <div class="text-sm font-bold text-white">High-Ticket Objection Handling [cite: 42, 85]</div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-brandCard/40 border border-slate-800/80">
+                        <div class="text-xs text-brandAccent font-mono mb-1">SKILL_04 // LITIGATION</div>
+                        <div class="text-sm font-bold text-white">Moot Court Oral Advocacy [cite: 12]</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="work" class="py-24 max-w-6xl mx-auto px-6 overflow-hidden">
+        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-12 gap-4">
+            <div>
+                <span class="text-xs font-mono text-brandAccent uppercase tracking-wider">// PERSISTENT LEDGER</span>
+                <h2 class="text-3xl font-extrabold text-white tracking-tight mt-1">Some things I've worked on</h2>
+            </div>
+            <div class="text-xs text-slate-500 font-mono flex items-center gap-2 bg-slate-900/60 px-3 py-1.5 rounded-lg border border-slate-800">
+                Swipe horizontally <span class="text-brandAccent">→</span>
+            </div>
+        </div>
+
+        <div class="flex gap-6 overflow-x-auto pb-8 pt-2 no-scrollbar snap-x snap-mandatory">
+            
+            <div class="min-w-[290px] sm:min-w-[360px] snap-start glass-panel rounded-2xl p-6 flex flex-col justify-between hover:border-brandAccent/40 transition-all shadow-xl group">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-brandAccent/10 border border-brandAccent/20 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">📈</div>
+                        <span class="text-[10px] font-mono text-slate-500 bg-slate-900 px-2 py-1 rounded">2025 - 2026</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">SDR Manager</h3>
+                    <p class="text-xs text-brandAccent mb-4 font-semibold">Landmark Technologies [cite: 36]</p>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Led 6-8 personnel tracking outbound campaigns across international markets[cite: 38]. Engineered high-conversion calling scripts inside GoHighLevel[cite: 41, 44].
+                    </p>
+                </div>
+                <div class="border-t border-slate-800/80 mt-6 pt-4 flex items-center justify-between">
+                    <span class="text-[10px] uppercase font-mono text-slate-500">Key Outcome</span>
+                    <span class="text-xs font-bold text-brandGold">$360K+ Generated [cite: 39]</span>
+                </div>
+            </div>
+
+            <div class="min-w-[290px] sm:min-w-[360px] snap-start glass-panel rounded-2xl p-6 flex flex-col justify-between hover:border-brandAccent/40 transition-all shadow-xl group">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-brandAccent/10 border border-brandAccent/20 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">⚖️</div>
+                        <span class="text-[10px] font-mono text-slate-500 bg-slate-900 px-2 py-1 rounded">2026 - Present</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Director Logistics</h3>
+                    <p class="text-xs text-brandAccent mb-4 font-semibold">BU Legal Nexus [cite: 14, 15]</p>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Commanding end-to-end operational assets, multi-tier society logistics, and execution schedules for workshops and flagship university operations[cite: 15, 16].
+                    </p>
+                </div>
+                <div class="border-t border-slate-800/80 mt-6 pt-4 flex items-center justify-between">
+                    <span class="text-[10px] uppercase font-mono text-slate-500">Department</span>
+                    <span class="text-xs font-bold text-white">Ops & Logistics [cite: 15]</span>
+                </div>
+            </div>
+
+            <div class="min-w-[290px] sm:min-w-[360px] snap-start glass-panel rounded-2xl p-6 flex flex-col justify-between hover:border-brandAccent/40 transition-all shadow-xl group">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-brandAccent/10 border border-brandAccent/20 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">🎯</div>
+                        <span class="text-[10px] font-mono text-slate-500 bg-slate-900 px-2 py-1 rounded">2022 - 2023</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Sales Closer</h3>
+                    <p class="text-xs text-brandAccent mb-4 font-semibold">Mindstorm Communication [cite: 56, 57]</p>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Promoted from SDR to Closer in 3 months[cite: 58]. Closed high-volume B2C deals within North American consumer campaigns[cite: 59].
+                    </p>
+                </div>
+                <div class="border-t border-slate-800/80 mt-6 pt-4 flex items-center justify-between">
+                    <span class="text-[10px] uppercase font-mono text-slate-500">Track</span>
+                    <span class="text-xs font-bold text-white">B2C Closures [cite: 59]</span>
+                </div>
+            </div>
+
+            <div class="min-w-[290px] sm:min-w-[360px] snap-start glass-panel rounded-2xl p-6 flex flex-col justify-between hover:border-brandAccent/40 transition-all shadow-xl group">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-brandAccent/10 border border-brandAccent/20 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">🏆</div>
+                        <span class="text-[10px] font-mono text-slate-500 bg-slate-900 px-2 py-1 rounded">Spring 2025</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">6th Intra Moot Court</h3>
+                    <p class="text-xs text-brandAccent mb-4 font-semibold">Bahria University [cite: 72]</p>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Secured absolute 1st place championship rank, proving robust argumentation and case presentation frameworks[cite: 74].
+                    </p>
+                </div>
+                <div class="border-t border-slate-800/80 mt-6 pt-4 flex items-center justify-between">
+                    <span class="text-[10px] uppercase font-mono text-slate-500">Standing</span>
+                    <span class="text-xs font-bold text-brandGold">Winner [cite: 74]</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6 max-w-4xl mx-auto relative">
+        <div class="glass-panel rounded-3xl p-8 sm:p-12 relative overflow-hidden flex flex-col md:flex-row gap-8 items-center justify-between shadow-2xl">
+            
+            <div class="text-center md:text-left">
+                <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight mb-2">Contact me</h2>
+                <p class="text-slate-400 text-sm max-w-sm">
+                    Open for pipeline expansion modules, sales leadership consultancy, or institutional operations management.
+                </p>
+            </div>
+
+            <div class="w-full md:w-auto flex flex-col gap-3 min-w-[260px]">
+                <a href="mailto:iammmkofficials@gmail.com" class="p-3.5 rounded-xl bg-brandBg/80 border border-slate-800 hover:border-brandAccent text-xs font-semibold text-slate-200 flex items-center gap-3 transition-all group">
+                    <span class="w-6 h-6 rounded-lg bg-brandAccent/10 flex items-center justify-center text-brandAccent group-hover:bg-brandAccent group-hover:text-brandBg transition-all">✉</span>
+                    iammmkofficials@gmail.com [cite: 4]
+                </a>
+                <a href="tel:+923357546799" class="p-3.5 rounded-xl bg-brandBg/80 border border-slate-800 hover:border-brandAccent text-xs font-semibold text-slate-200 flex items-center gap-3 transition-all group">
+                    <span class="w-6 h-6 rounded-lg bg-brandAccent/10 flex items-center justify-center text-brandAccent group-hover:bg-brandAccent group-hover:text-brandBg transition-all">📞</span>
+                    +92 335 7546799 [cite: 3]
+                </a>
+                <a href="https://linkedin.com/in/iammmkofficials" target="_blank" class="p-3.5 rounded-xl bg-brandBg/80 border border-slate-800 hover:border-brandAccent text-xs font-semibold text-slate-200 flex items-center gap-3 transition-all group">
+                    <span class="w-6 h-6 rounded-lg bg-brandAccent/10 flex items-center justify-center text-brandAccent group-hover:bg-brandAccent group-hover:text-brandBg transition-all">in</span>
+                    Connect on LinkedIn [cite: 7]
+                </a>
+            </div>
+            
+            <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-brandAccent/5 rounded-full blur-3xl pointer-events-none"></div>
+        </div>
+        
+        <div class="text-center text-[10px] font-mono text-slate-600 mt-16 tracking-wide">
+            &copy; 2026 MUHAMMAD MUDASSIR KHAN. PRODUCED VIA GITHUB PLATFORM MANAGEMENT.
+        </div>
+    </section>
+
+</body>
+</html>
